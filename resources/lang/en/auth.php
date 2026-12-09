@@ -1,0 +1,20 @@
+<?php
+
+return [
+
+    /*
+    |--------------------------------------------------------------------------
+    | Linhas de Linguagem de Autenticação
+    |--------------------------------------------------------------------------
+    |
+    | As seguintes linhas de linguagem são usadas durante a autenticação para
+    | várias mensagens que precisamos exibir ao usuário. Você pode modificar
+    | essas linhas de acordo com os requisitos do seu aplicativo.
+    |
+    */
+
+    'failed' => 'Essas credenciais não correspondem aos nossos registros.',
+    'password' => 'A senha fornecida está incorreta.',
+    'throttle' => 'Muitas tentativas de login. Tente novamente em :seconds segundos.',
+
+];

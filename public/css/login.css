@@ -1,0 +1,183 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+/* Garantir que o body não tenha margens */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Playfair Display", serif;
+    background: linear-gradient(135deg, #ffeef8, #ffffff);
+}
+
+/* Navbar fixa no topo */
+.navbar {
+    width: 100%;
+    height: 60px; /* Altura fixa */
+    background-color: #ffffff;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex;
+    align-items: flex;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.crown-icon {
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle at top, #ff80ab, #ff4081);
+    clip-path: polygon(
+        50% 0%,
+        62% 35%,
+        87% 35%,
+        68% 57%,
+        76% 90%,
+        50% 75%,
+        24% 90%,
+        32% 57%,
+        13% 35%,
+        38% 35%
+    );
+}
+
+.navbar h1 {
+    font-size: 24px;
+    color: #d63384;
+}
+
+.content {
+    margin-top: 80px; /* Espaço equivalente à altura da navbar */
+    padding: 20px;
+}
+
+/* Container do formulário */
+.luxury-container {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 40px 30px;
+    border: 2px solid #ffd1e1;
+}
+
+/* Títulos */
+h2 {
+    font-size: 28px;
+    color: #d63384;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #a68292;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+label {
+    font-weight: bold;
+    margin: 10px 0 5px;
+    text-align: left;
+    color: #d63384;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ffd1e1;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #555;
+    background: #fff;
+    transition: box-shadow 0.3s, border 0.3s;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+input:focus {
+    box-shadow: 0 0 5px #d63384;
+    border-color: #d63384;
+    outline: none;
+}
+
+/* Botão */
+.btn {
+    background: linear-gradient(to right, #ff80ab, #ff4081);
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 15px rgba(255, 64, 129, 0.5);
+}
+
+/* Links */
+.register-text,
+.forgot-password {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #a68292;
+}
+
+.register-text a,
+.forgot-password a {
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.register-text a:hover,
+.forgot-password a:hover {
+    color: #ff4081;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .luxury-container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    input,
+    select,
+    .btn {
+        font-size: 14px;
+    }
+}
